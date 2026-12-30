@@ -1,2 +1,3 @@
-# cavephone-plugin
-The plugin for the CavePhone Mod.
+# CavePhone Plugin
+
+This plugin adds phones to your server.
