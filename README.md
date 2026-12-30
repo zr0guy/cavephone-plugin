@@ -1,3 +1,3 @@
 # CavePhone Plugin
 
-This plugin adds phones to your server.
+This plugin adds phones to CaveSMP.de
